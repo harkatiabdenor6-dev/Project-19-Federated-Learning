@@ -27,7 +27,7 @@ This project studies how different data distributions among clients affect the p
 Coming soon.
 
 ## Team
-- HARKATI ABDENNOUT
+- HARKATI ABDENNOUR
 - ALLAG MOUHAMED TAKY EDDINE
 
 ## Project Status
