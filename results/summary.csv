@@ -1,0 +1,3 @@
+Distribution,Accuracy_Mean,Accuracy_Std,Loss_Mean,Loss_Std
+Balanced,1.0,0.0,0.09857617171773514,0.0003439343219920836
+Heterogeneous,1.0,0.0,0.10466684504152138,0.0032478072900996064
